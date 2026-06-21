@@ -1,0 +1,38 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+
+# Runtime data and generated outputs
+inputs/*
+outputs/*
+output/*
+!inputs/.gitkeep
+!outputs/.gitkeep
+!output/.gitkeep
+
+# Model weights are downloaded/cached by install.sh.
+*.pt
+models/*.pt
+
+# Local sample media
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+!docs/**/*.jpg
+!docs/**/*.jpeg
+!docs/**/*.png

@@ -1,0 +1,18 @@
+# Cat detector configuration (flat schema — read by cat_detector.load_config).
+# Change `model` to switch YOLO weights without editing code.
+#
+# Verified 2026-06-01 against Ultralytics docs + GitHub releases: YOLO26 is real
+# (released 2026-01-14, weights file yolo26n.pt), supported in ultralytics>=8.4.52.
+# Variants: yolo26n/s/m/l/x.pt (n=fastest, x=most accurate).
+# Well-established fallback if needed: yolo11n.pt.
+model: yolo26s-seg.pt
+
+# Default confidence threshold (0.0-1.0). Overridable with --conf.
+conf: 0.5
+
+# Default output directory for single-file runs (cat_detector.py). Overridable with --out-dir.
+out_dir: output
+
+# Batch pipeline (batch_process.py) directories, relative to project root.
+inputs_dir: inputs
+outputs_dir: outputs
